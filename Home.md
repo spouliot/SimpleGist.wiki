@@ -9,7 +9,17 @@ The code will look for the token in the following locations and order of precede
 
 ## Errors
 
+### BadRequest
+
+Something is likley misencoded in the attached file. This could be a bug in
+SimpleGist. Please file an [issue](https://github.com/spouliot/SimpleGist/issues/new).
+
 ### Unauthorized
 
 The token was not accepted by the GitHub API. This can happen if the token
 could not be found (e.g. no `.gist` file) or if it has expired.
+
+### UnprocessableEntity
+
+A file is required to create a gist. An unique empty file will return
+this error.
